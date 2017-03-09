@@ -1,6 +1,7 @@
 ### Navigation<br>
 Event<br>
 * CommandEvent<br>
+
 IDiscordEntity
 * IDiscordAudioChannel
 * IDiscordGuild
