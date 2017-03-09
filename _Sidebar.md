@@ -1,7 +1,7 @@
 ### Navigation<br>
 Getting Started
 
-Discord
+####Discord
 * AudioClients
 * AudioChannels
 * Embeds
@@ -11,9 +11,9 @@ Discord
 * Roles
 * Users
 
-Event
-* CommandEvent
+####Events
+* CommandEvents
 
-Instances
+####Instances
 * AddonInstance
 * ModuleInstance
