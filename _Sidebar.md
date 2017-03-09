@@ -1,9 +1,19 @@
 ### Navigation<br>
-Event<br>
-* CommandEvent<br>
+Getting Started
 
-IDiscordEntity
-* IDiscordAudioChannel
-* IDiscordGuild
-* IDiscordMessageChannel
-* IDiscordUser
+Discord
+* AudioClients
+* AudioChannels
+* Embeds
+* Guilds
+* MessageChannels
+* Messages
+* Roles
+* Users
+
+Event
+* CommandEvent
+
+Instances
+* AddonInstance
+* ModuleInstance
