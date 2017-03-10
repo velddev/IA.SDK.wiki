@@ -17,7 +17,7 @@ There are two ways to download the SDK
 
 [EASY WAY]
 Go to the Code<> tab and press this button
-![easy way image](http://imgur.com/7niGwEX)
+![easy way image](http://imgur.com/7niGwEX.png)
 
 ```csharp
 public class Addon : IAddon
