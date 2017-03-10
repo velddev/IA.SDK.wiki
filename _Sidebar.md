@@ -1,5 +1,5 @@
-### Navigation<br>
-Getting Started
+### Navigation
+(Getting Started)[https://github.com/velddev/IA.SDK/wiki/Getting-started]
 
 ####Discord
 * AudioClients
