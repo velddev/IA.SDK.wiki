@@ -44,6 +44,10 @@ Once this is finished, You want to right click on "References" and press "Add Re
 
 ![step three](http://imgur.com/NsoxmrX.png)
 
+To add IA.SDK as a reference, go to the Projects->Solution and tick the IA.SDK box like shown below
+
+![step four](http://i.imgur.com/iFReEA4.png)
+
 Now, you're all set up to work on your addon 😄 
 
 ## The Code
